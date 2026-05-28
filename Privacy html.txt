@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Datenschutzerklärung</title>
+</head>
+<body style="font-family: Arial; padding: 40px; background:#111; color:white;">
+  <h1>Datenschutzerklärung</h1>
+
+
+  <p>Dieser Discord-Bot speichert nur Daten, die für die Funktion des Bots notwendig sind.</p>
+
+
+  <h2>Gespeicherte Daten</h2>
+  <ul>
+    <li>Discord User IDs</li>
+    <li>Server IDs</li>
+    <li>Nachrichtenbezogene Daten (falls benötigt)</li>
+  </ul>
+
+
+  <p>Die Daten werden nicht an Dritte weitergegeben.</p>
+
+
+  <p>Kontakt: dennisbrettschneider2@gmail.com </p>
+
+
+  <p>Stand: 2026</p>
+</body>
+</html>

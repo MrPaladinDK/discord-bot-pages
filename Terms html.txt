@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Nutzungsbedingungen</title>
+</head>
+<body style="font-family: Arial; padding: 40px; background:#111; color:white;">
+  <h1>Nutzungsbedingungen</h1>
+
+
+  <p>Mit der Nutzung dieses Discord-Bots erklärst du dich mit folgenden Bedingungen einverstanden:</p>
+
+
+  <ol>
+    <li>Der Bot darf nicht für illegale Aktivitäten genutzt werden.</li>
+    <li>Missbrauch des Bots kann zum Ausschluss führen.</li>
+    <li>Es gibt keine Garantie auf dauerhafte Verfügbarkeit.</li>
+    <li>Der Entwickler haftet nicht für Schäden oder Datenverlust.</li>
+  </ol>
+
+
+  <p>Durch Nutzung des Bots akzeptierst du diese Bedingungen.</p>
+
+
+  <p>Kontakt: dennisbrettschneider2@gmail.com </p>
+
+
+  <p>Stand: 2026</p>
+</body>
+</html>

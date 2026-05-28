@@ -1,0 +1,23 @@
+﻿Datenschutzerklärung
+
+
+Dieser Discord-Bot speichert nur Daten, die für die Funktion des Bots notwendig sind.
+
+
+Gespeicherte Daten können sein:
+- Discord User IDs
+- Server IDs
+- Nachrichtenbezogene Daten (nur wenn für Features notwendig)
+
+
+Die Daten werden nicht an Dritte weitergegeben.
+
+
+Der Bot dient ausschließlich zur Nutzung innerhalb von Discord.
+
+
+Bei Fragen oder Löschung von Daten:
+Kontakt: dennisbrettschneider2@gmail.com
+
+
+Stand: 2026
